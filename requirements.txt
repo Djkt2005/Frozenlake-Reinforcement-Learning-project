@@ -1,0 +1,6 @@
+numpy
+gym
+matplotlib
+pandas
+pytest
+
